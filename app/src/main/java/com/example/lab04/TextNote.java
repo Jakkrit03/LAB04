@@ -17,6 +17,11 @@ public class TextNote extends Note {
         this.content = content;
     }
 
+    public void setTitle(String title) {
+
+
+    }
+
     @Override
     public String getSummary() {
         if (content == null || content.isEmpty()) {
