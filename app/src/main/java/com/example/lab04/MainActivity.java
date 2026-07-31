@@ -1,18 +1,13 @@
 package com.example.lab04;
 
-import static android.icu.lang.UCharacter.GraphemeClusterBreak.V;
+
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
-
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
 
 public class MainActivity extends AppCompatActivity {
     Button mButton;
@@ -33,7 +28,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View view) {
                 System.out.println("Clickkkkkkkkkkk");
-                Intent AboutMe = new Intent(getApplicationContext(), AboutMeActivity2.class);
+                Intent AboutMe = new Intent(getApplicationContext(), AboutMeActivity.class);
                 startActivity(AboutMe);
 
             }
