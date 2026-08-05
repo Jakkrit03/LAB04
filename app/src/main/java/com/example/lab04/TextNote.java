@@ -4,7 +4,7 @@ package com.example.lab04;
 public class TextNote extends Note {
     private String content;
 
-    public TextNote(String title, String content) {
+    public TextNote(String title, String content, String strOfDate) {
         super(title);
         this.content = content;
     }
@@ -17,10 +17,7 @@ public class TextNote extends Note {
         this.content = content;
     }
 
-    public void setTitle(String title) {
 
-
-    }
 
     @Override
     public String getSummary() {

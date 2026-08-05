@@ -1,15 +1,20 @@
 package com.example.lab04;
 
+import java.util.Date;
+
 public class NoteController {
+
     private AddNoteActivity view;
-    public NoteController(AddNoteActivity View) {
+
+    public NoteController(AddNoteActivity view) {
         this.view = view;
     }
-    public void saveNote(String title, String content,String date){
-        TextNote textNote1 = new TextNote(title,date);
-        textNote1.setContent(content);
 
-       view.display888(textNote1);
+    public void saveNote(String strOftitle, String strOfContent, String strOfDate) {
+        Note newNote;
+        newNote = new TextNote(strOftitle, strOfContent, strOfDate);
+//        TextNote textNote1 = new TextNote(strOftitle, strOfContent);
+//         view.display888(textNote1);
     }
 
 }

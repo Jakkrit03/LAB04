@@ -18,6 +18,8 @@ import java.util.Date;
 public class AddNoteActivity extends AppCompatActivity {
     EditText title,content;
     Button addNote;
+    Button back;
+    Button checkList;
     TextView showNote;
     NoteController controller;
 
@@ -35,13 +37,16 @@ public class AddNoteActivity extends AppCompatActivity {
         title = findViewById(R.id.editTextText);
         content = findViewById(R.id.editTextText2);
         addNote = findViewById(R.id.button4);
-//        showNote = findViewById(R.id.textView2);
+        back = findViewById(R.id.button);
+        checkList = findViewById(R.id.button5);
+        showNote = findViewById(R.id.textView3);
+
         controller = new NoteController(this);
 
         addNote.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-//                Intent stroftitle = new Intent(getApplicationContext(), MainActivity.class);
+//                Intent strOftitle = new Intent(getApplicationContext(), MainActivity.class);
                 //7/31
 
                 String strOfTitle = title.getText().toString();
@@ -49,13 +54,31 @@ public class AddNoteActivity extends AppCompatActivity {
                 String strOfDate = new Date().toString();
 
                 controller.saveNote(strOfTitle, strOfContent, strOfDate);
+                showNote.setText("Title: " + strOfTitle + "\nContent: " + strOfContent + "\nDate: " + strOfDate);
 
             }
 
         });
+        //--
+        back.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent back = new Intent(getApplicationContext(), MainActivity.class);
+                startActivity(back);
+            }
+        });
+        checkList.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent checkListIntent = new Intent(AddNoteActivity.this, CheckListNoteActivity.class);
+                startActivity(checkListIntent);
+            }
+        });
+        //--
 
     }
-    void display888(TextNote note) {
+    public void display888(TextNote note) {
         showNote.setText(note.getSummary());
     }
 }
+

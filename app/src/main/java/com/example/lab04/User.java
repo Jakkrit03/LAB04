@@ -30,4 +30,14 @@ public class User {
     public void setPassword(String password) {
         this.password = password;
     }
+
+
+    public Note[] getAllNote() {
+        return null;
+    }
+    public String name() {
+        return this.name;
+    }
+
+
 }
