@@ -4,7 +4,7 @@ package com.example.lab04;
 public class TextNote extends Note {
     private String content;
 
-    public TextNote(String title, String content, String strOfDate) {
+    public TextNote(String title, String content) {
         super(title);
         this.content = content;
     }

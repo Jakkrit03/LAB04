@@ -25,7 +25,6 @@ public class CheckListNoteActivity extends AppCompatActivity {
         buttonAdd = findViewById(R.id.buttonAdd);
         layoutContainer = findViewById(R.id.layoutContainer);
 
-        // 3. กำหนดว่าถ้ากดปุ่ม "เพิ่ม" ให้ทำงานในเมธอด addItem()
         buttonAdd.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {

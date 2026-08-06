@@ -46,18 +46,12 @@ public class AddNoteActivity extends AppCompatActivity {
         addNote.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-//                Intent strOftitle = new Intent(getApplicationContext(), MainActivity.class);
-                //7/31
-
                 String strOfTitle = title.getText().toString();
                 String strOfContent = content.getText().toString();
-                String strOfDate = new Date().toString();
 
-                controller.saveNote(strOfTitle, strOfContent, strOfDate);
-                showNote.setText("Title: " + strOfTitle + "\nContent: " + strOfContent + "\nDate: " + strOfDate);
 
+                controller.saveNote(strOfTitle, strOfContent);
             }
-
         });
         //--
         back.setOnClickListener(new View.OnClickListener() {
@@ -77,8 +71,12 @@ public class AddNoteActivity extends AppCompatActivity {
         //--
 
     }
-    public void display888(TextNote note) {
-        showNote.setText(note.getSummary());
+    public void displayNote(Note note) {
+        // ให้ View ดึงข้อมูลจาก Model มาแสดงผล ตามที่ Controller สั่ง
+        String displayText = "Title: " + note.getTitle() +
+                "\nSummary: " + note.getSummary() +
+                "\nDate: " + note.getCreatedDate().toString();
+        showNote.setText(displayText);
     }
 }
 
