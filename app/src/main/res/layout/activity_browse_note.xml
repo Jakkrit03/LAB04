@@ -5,10 +5,4 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:scrollbarThumbHorizontal="@drawable/sss"
-    android:scrollbarThumbVertical="@drawable/sss"
-    android:scrollbarTrackHorizontal="@drawable/sss"
-    android:scrollbarTrackVertical="@drawable/sss"
-    tools:context=".sss">
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+    tools:context=".BrowseNoteActivity"/>
